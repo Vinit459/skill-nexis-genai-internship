@@ -1,0 +1,11 @@
+# Week 1 Notes - Python Basics
+- Variable = value store karne ke liye box, jaise name = "Vinit"
+- Data types: int (10), float (3.5), str ("hello"), bool (True/False)
+- Operators: + - * / % **
+- input() user se value leta hai, int() se number me badalte hain
+- if-else: condition check karke decision
+- for loop: repeat kaam, range(1,6) = 1 se 5
+- list: [ ] me kai values, index 0 se shuru
+- dictionary: key-value, student["name"]
+- function: def se banta hai, return se jawab milta hai
+- string methods: upper(), lower(), len()
