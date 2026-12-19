@@ -1,0 +1,8 @@
+{"question": "What is Python?", "answer": "Python is a simple programming language used for web, data and AI work."}
+{"question": "What is machine learning?", "answer": "Machine learning means a computer learns patterns from data instead of fixed rules."}
+{"question": "What is an LLM?", "answer": "An LLM is a large language model trained on huge text data to understand and generate language."}
+{"question": "What is RAG?", "answer": "RAG means the model first searches documents and then answers using that information."}
+{"question": "What is fine-tuning?", "answer": "Fine-tuning means training a ready model further on your own small dataset for a specific task."}
+{"question": "What is LoRA?", "answer": "LoRA fine-tunes only small extra layers, so training is fast and needs less memory."}
+{"question": "What is a prompt?", "answer": "A prompt is the instruction or question we give to an AI model."}
+{"question": "What is an AI agent?", "answer": "An AI agent can plan steps, use tools and complete a task on its own."}
